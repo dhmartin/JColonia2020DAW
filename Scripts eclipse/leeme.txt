@@ -27,9 +27,9 @@ w11_install64 - windowbuilder.cmd
 
 Descargas:
 ==========
-OpenJDK25U-jdk_x64_windows_hotspot_25.0.4.1_1.zip
+OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip
 	https://github.com/adoptium/temurin25-binaries/releases/latest/
-	https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jdk_x64_windows_hotspot_25.0.4.1_1.zip
+	https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip
 
 OpenJDK27U-jdk_x64_windows_hotspot_27_35.zip
 	https://github.com/adoptium/temurin27-binaries/releases/latest/
