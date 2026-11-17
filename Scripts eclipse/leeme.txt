@@ -31,10 +31,9 @@ OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip
 	https://github.com/adoptium/temurin25-binaries/releases/latest/
 	https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip
 
-OpenJDK27U-jdk_x64_windows_hotspot_27_35.zip
+OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip
 	https://github.com/adoptium/temurin27-binaries/releases/latest/
-	https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-jdk_x64_windows_hotspot_27_35.zip
-
+	https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip
 
 eclipse-java-2026-09-R-win32-x86_64.zip
 eclipse-jee-2026-09-R-linux-gtk-x86_64.tar.gz

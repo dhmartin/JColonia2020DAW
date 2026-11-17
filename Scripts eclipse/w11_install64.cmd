@@ -26,7 +26,7 @@ MOVE "%JAVADEST%\jdk-25*" "%JAVADEST%\jdk25"
 ECHO.
 
 ECHO Descomprimiendo «openJDK27» en %JAVADEST%:
-%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\OpenJDK27U-jdk_x64_windows_hotspot_27_35.zip"
+%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip"
 MOVE "%JAVADEST%\jdk-27*" "%JAVADEST%\jdk27"
 ECHO.
 
