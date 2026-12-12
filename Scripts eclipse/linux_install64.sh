@@ -10,7 +10,7 @@ PROFILEDIR="/etc/profile.d"
 MENUFILE="/usr/share/applications/eclipse.desktop"
 
 LISTA="
-	eclipse-jee-2026-09-R-linux-gtk-x86_64.tar.gz
+	eclipse-jee-2026-12-R-linux-gtk-x86_64.tar.gz
 	"
 
 USUARIO="$(id -u)"
@@ -42,7 +42,7 @@ if [[ "$USUARIO" -eq 0 ]] ; then
 	echo -e "\nVerifique que el JRE empleado por Eclipse es" &&
 	echo -e "el JDK deseado. Edítelo y apunte URL Javadoc" &&
 	echo -e "a una réplica de:" &&
-	echo -e "\thttps://docs.oracle.com/en/java/javase/21/docs/api/\n"
+	echo -e "\thttps://docs.oracle.com/en/java/javase/25/docs/api/\n"
 
 	if [ $? -eq 0 -a -d "$PROFILEDIR" ]; then
 		if [[ ! -f "$PROFILEDIR/$PROFILE" ]] ||
