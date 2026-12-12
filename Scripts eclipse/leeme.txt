@@ -27,13 +27,13 @@ w11_install64 - windowbuilder.cmd
 
 Descargas:
 ==========
-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip
+OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip
 	https://github.com/adoptium/temurin25-binaries/releases/latest/
-	https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip
+	https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip
 
-OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip
+OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip
 	https://github.com/adoptium/temurin27-binaries/releases/latest/
-	https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip
+	https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip
 
 eclipse-java-2026-09-R-win32-x86_64.zip
 eclipse-jee-2026-09-R-linux-gtk-x86_64.tar.gz
@@ -77,7 +77,7 @@ Doxygen:
 Graphviz: 
 	https://graphviz.gitlab.io/download/
 	https://gitlab.com/graphviz/graphviz/-/releases
-	https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/16.1.0/windows_10_cmake_Release_Graphviz-16.1.0-win64.zip
+	https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/16.1.2/windows_10_cmake_Release_Graphviz-16.1.2-win64.zip
 
 WindowBuilder:
 	https://www.eclipse.org/windowbuilder/downloads/

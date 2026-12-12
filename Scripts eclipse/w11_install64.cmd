@@ -21,19 +21,19 @@ ECHO Descomprimiendo «eclipse» en %PROGRAMDEST%:
 ECHO.
 
 ECHO Descomprimiendo «openJDK25» en %JAVADEST%:
-%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\OpenJDK25U-jdk_x64_windows_hotspot_25.0.5_8.zip"
+%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip"
 MOVE "%JAVADEST%\jdk-25*" "%JAVADEST%\jdk25"
 ECHO.
 
 ECHO Descomprimiendo «openJDK27» en %JAVADEST%:
-%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.0.2_1.zip"
+%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip"
 MOVE "%JAVADEST%\jdk-27*" "%JAVADEST%\jdk27"
 ECHO.
 
 ECHO Descomprimiendo «doxygen» y «graphviz» en %JAVADEST%:
 MKDIR "%JAVADEST%\doxygen"
 %UNZIP_DEST%"%JAVADEST%\doxygen" "%SRCDIR%\doxygen-1.18.0.windows.x64.bin.zip"
-%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\windows_10_cmake_Release_Graphviz-16.1.0-win64.zip"
+%UNZIP_DEST%"%JAVADEST%" "%SRCDIR%\windows_10_cmake_Release_Graphviz-16.1.2-win64.zip"
 
 MOVE "%JAVADEST%\Graphviz*" "%JAVADEST%\graphviz.0"
 MOVE "%JAVADEST%\graphviz.0\bin" "%JAVADEST%\graphviz"
